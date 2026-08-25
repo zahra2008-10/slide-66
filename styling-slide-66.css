@@ -1,0 +1,69 @@
+header {
+  text-align: center;
+}
+.btn-top {
+  border: 1px solid white;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 1px 1px 2px gray;
+}
+
+.container-1 {
+  display: flex;
+  gap: 2rem;
+  margin-left: 120px;
+}
+
+.card-1 {
+  border: 2px solid gainsboro;
+  width: 300px;
+  height: 500px;
+  border-radius: 20px;
+  background: linear-gradient(azure);
+  padding-left: 10px;
+  box-shadow: 4px 4px 8px gray;
+}
+.card {
+  border: 2px solid gainsboro;
+  width: 300px;
+  height: 500px;
+  border-radius: 20px;
+  background-color: rgb(252, 249, 245);
+  padding-left: 10px;
+  box-shadow: 4px 4px 8px gray;
+}
+b {
+  font-size: x-large;
+}
+
+.btn {
+  border-radius: 10px;
+  background-color: black;
+  width: 270px;
+  border: 1px solid rgb(252, 249, 245);
+  box-shadow: 4px 4px px gray;
+  padding: 8px;
+  color: white;
+}
+
+.btn-1 {
+  border-radius: 10px;
+  background-color: rgb(35, 35, 39);
+  width: 270px;
+  border: 1px solid rgb(252, 249, 245);
+  box-shadow: 4px 4px px gray;
+  padding: 8px;
+  color: white;
+}
+button {
+  border-radius: 10px;
+  background-color: white;
+  width: 270px;
+  border: 1px solid rgb(252, 249, 245);
+  box-shadow: 4px 4px px gray;
+  padding: 5px;
+}
+.small {
+  display: flex;
+  justify-content: space-between;
+}
